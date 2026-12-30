@@ -10,3 +10,6 @@ All solved problems organized by pattern/category.
 ## Math & Geometry
 - [Reverse Integer](./LeetCode/Medium/Reverse%20Integer) - *Medium*
 - [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) - *Easy*
+
+## Uncategorized
+- [4Sum](./LeetCode/Medium/4Sum) - *Medium*
